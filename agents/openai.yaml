@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yiant Publish Articles"
+  short_description: "从 Yiant 关键词表生成、校验和发布英文 SEO/GEO 文章"
+  default_prompt: "使用 $yiant-publish-articles run once 发布下一篇 Yiant 英文文章，核验网页后回填表格。"
